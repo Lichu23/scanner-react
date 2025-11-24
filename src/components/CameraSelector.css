@@ -1,0 +1,71 @@
+/* CameraSelector.css */
+.camera-selector-container {
+  margin-bottom: 16px;
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.camera-label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #495057;
+  text-align: left;
+}
+
+.camera-select-dropdown {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 15px;
+  border-radius: 10px;
+  border: 2px solid #ced4da;
+  background-color: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #495057;
+}
+
+.camera-select-dropdown:hover:not(:disabled) {
+  border-color: #667eea;
+  box-shadow: 0 2px 6px rgba(102, 126, 234, 0.15);
+}
+
+.camera-select-dropdown:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.camera-select-dropdown:disabled {
+  background-color: #f8f9fa;
+  cursor: not-allowed;
+  opacity: 0.6;
+  border-color: #dee2e6;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .camera-selector-container {
+    max-width: 340px;
+  }
+
+  .camera-label {
+    font-size: 13px;
+  }
+
+  .camera-select-dropdown {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .camera-selector-container {
+    max-width: 300px;
+  }
+}
